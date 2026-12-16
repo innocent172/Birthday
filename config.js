@@ -19,12 +19,12 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
+  name: "Rimy",        // her name, the way you'd write it in a sentence
+  nickname: "Rimyy",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
+  portrait: "assets/images/Rim1.png",     // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "",              // your name. "" = your name is never shown anywhere
@@ -51,9 +51,11 @@ window.BDAY_CONFIG = {
   // example line below, remove the // in front of it and change the file name.
   // To remove a photo, delete its line.
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    // { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/Rim2.jpeg", caption: "" },
+    { src: "assets/images/Rim3.jpg", caption: "" },
+    { src: "assets/images/Rim4.jpg", caption: "" },
+    { src: "assets/images/Rim5.jpg", caption: "" },
+    { src: "assets/images/Rim6.jpg", caption: "" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
@@ -96,8 +98,8 @@ a piece of happiness to you
 I made all this...
 as a birthday present to you
 
-I'm glad we met on zzz
-thanks for the friendship we made
+I'm glad we met on 8 October 2024
+thanks for the relationship we made
 thanks for everything
 
 I wish you all the best
@@ -135,7 +137,8 @@ and make it the best memory..
 
 lastly...
 I'd like to wish you one more time
-a very happy birthday babyy ❤️
+a very happy birthday babyy ❤️ 
+Mradul without Rimli is nothing...
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
